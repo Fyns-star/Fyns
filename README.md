@@ -1,2 +1,2 @@
 # Fyns
-Automasi 
+Automasi Jadwal
